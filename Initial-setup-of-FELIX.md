@@ -44,7 +44,7 @@ This documentation assumes that you are using an FLX-712 card, on a Linux CentOS
 
 6. Acquire the FELIX software suite with the appropriate version that is usable with your loaded firmware and driver, then ensure that low-level functionalities work as expected. Preferably, acquire all the following tools' output:
 
-* flx-info
-* flx-init
-* flx-dma-test
+    * flx-info
+    * flx-init
+    * flx-dma-test
 
