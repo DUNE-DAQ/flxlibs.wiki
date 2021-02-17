@@ -1,12 +1,17 @@
 ## Clone and checkout FELIX software
-1. Clone the following repository:
-   https://gitlab.cern.ch/atlas-tdaq-felix/software
+1. Clone the following repository, and `cd` to it. All the commands below should executed in the same sequence, otherwise it won't work.
+   [https://gitlab.cern.ch/atlas-tdaq-felix/software](https://gitlab.cern.ch/atlas-tdaq-felix/software)
 
 2. Clone all the repositories:
       `./clone_all.sh ssh`
 
    Or if you have a kerberos ticket:
       `./clone_all.sh krb5`
+
+3. Checkout appropriate branches. (For now, the rm5 ones):
+   ```
+   ./checkout_all.sh rm-5.0
+   ```
 
 3. Setup FELIX environment:
    ```
@@ -25,4 +30,11 @@
    cd ..
 
    ```
-   
+
+6. If everything compiled successfully, copy the minimal set to a target dir:
+   ```
+   rm -rf flxlibs-deps
+   ./copy-minimal.sh
+   ```
+
+7. We have the minimal set of dependencies required by `flxlibs` in the `flxlibs-deps` directory. One would need to produce a UPS or other package from this.
