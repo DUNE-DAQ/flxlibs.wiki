@@ -15,3 +15,14 @@
 
 4. Wget the "hack" script from this repository, that overrides the CMake and GCC versions:
    
+
+5. Do the following steps:
+   ```
+   source change-compiler.sh 
+   cmake_config x86_64-centos7-gcc8-opt
+   cd x86_64-centos7-gcc8-opt
+   make -j
+   cd ..
+
+   ```
+   
