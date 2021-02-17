@@ -1,4 +1,3 @@
-## Clone and checkout FELIX software
 1. Clone the following repository, and `cd` to it. All the commands below should executed in the same sequence, otherwise it won't work.
    [https://gitlab.cern.ch/atlas-tdaq-felix/software](https://gitlab.cern.ch/atlas-tdaq-felix/software)
 
