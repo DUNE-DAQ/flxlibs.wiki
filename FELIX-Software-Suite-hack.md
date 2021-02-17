@@ -18,7 +18,10 @@
    ```
 
 4. Wget the "hack" script from this repository, that overrides the CMake and GCC versions:
-   
+   ```
+   wget https://raw.githubusercontent.com/DUNE-DAQ/flxlibs/develop/scripts/sw-suite/change-compiler.sh
+   wget https://raw.githubusercontent.com/DUNE-DAQ/flxlibs/develop/scripts/sw-suite/copy-minimal.sh
+   ```
 
 5. Do the following steps:
    ```
