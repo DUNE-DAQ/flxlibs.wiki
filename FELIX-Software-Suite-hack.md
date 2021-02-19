@@ -5,7 +5,7 @@
 1. Clone the following repository, and `cd` to it. All the commands below should executed in the same sequence, otherwise it won't work.
    [https://gitlab.cern.ch/atlas-tdaq-felix/software](https://gitlab.cern.ch/atlas-tdaq-felix/software)
 
-2. To clone the repositories needed for the minimal set, wget the `clone_all-minimal.sh` script:
+2. To clone the repositories needed for the minimal set, download the `clone_all-minimal.sh` script:
       ```
       wget https://raw.githubusercontent.com/DUNE-DAQ/flxlibs/develop/scripts/sw-suite/clone_all-minimal.sh
       chmod +x clone_all-minimal.sh
