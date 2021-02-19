@@ -12,10 +12,12 @@
       ```
    
    Then clone the repositories by running the script:
-      `./clone_all-minimal.sh ssh`
+   
+   `./clone_all-minimal.sh ssh`
 
    Or if you have a kerberos ticket:
-      `./clone_all-minimal.sh krb5`
+   
+   `./clone_all-minimal.sh krb5`
 
 3. Checkout appropriate branches. (For now, the rm5 ones):
    ```
