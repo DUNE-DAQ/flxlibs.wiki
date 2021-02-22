@@ -18,4 +18,4 @@ This section describes which DUNE-DAQ software and `flxlibs` version are compati
 
    | DUNE-DAQ      | flxlibs       | Firmware     | Configuration |
    | ------------- |:-------------:| ------------:| ------------- |
-   | since v2.3    | develop       | RM5 P2. (2.) | 1.1, 1.2
+   | since v2.3    | develop       | RM5 (2.)     | 1.1, 1.2
