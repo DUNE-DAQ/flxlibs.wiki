@@ -13,8 +13,8 @@ The location of configuration files for elinks and emulators can be found here: 
    1. [rm5-emu-5links-slr1](https://cernbox.cern.ch/index.php/s/WErCHcdi5KoE8ci) - Enables on SLR1 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation.
    2. [rm5-emu-5links-slr2](https://cernbox.cern.ch/index.php/s/WMy1ekVHm9ceGGs) - Enables on SLR1 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation.
 
-## Compatility list
-This section describes which DUNE-DAQ software and flxlibs version are compatible with which firmware and configuration set.
+## Compatibility list
+This section describes which DUNE-DAQ software and `flxlibs` version are compatible with which firmware and configuration set.
 
    | DUNE-DAQ      | flxlibs       | Firmware     | Configuration |
    | ------------- |:-------------:| ------------:| ------------- |
