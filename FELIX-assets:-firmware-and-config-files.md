@@ -4,8 +4,9 @@ Commit hashes, build timestamps can be found based on the name and in the firmwa
 1. **RM4 ATLAS Phase1 JBSC**: https://cernbox.cern.ch/index.php/s/JyhtS7Odj5rvsFP
    1. This firmware is/was the production firmware in ProtoDUNE-SP.
 2. **RM5 ATLAS Phase2**: https://cernbox.cern.ch/index.php/s/7gY7HkSBDsz6lCV 
-   1. Built-in JumboBlock/Superchunk support,
-   2. Contains AMD EPYC architecture specific fixes
+   1. As on ATLAS FELIX firmware [Espace](https://espace.cern.ch/ATLAS-FELIX/Shared%20Documents/Bitfiles_development/FLX712_FULLMODE_24CH_CLKSELECT_GIT_phase2-FLX-1368_PEXInitForEPYC_rm-5.0_1070_201113_11_29.tar.gz) 
+   2. Built-in JumboBlock/Superchunk support,
+   3. Contains AMD EPYC architecture specific fixes
 
 ## Register Map Configuration files
 The location of configuration files for elinks and emulators can be found here: https://cernbox.cern.ch/index.php/s/uUi31McesqajCR6
