@@ -11,7 +11,7 @@ Commit hashes, build timestamps can be found based on the name and in the firmwa
 ## Register Map configuration files
 The location of configuration files for elinks and emulators can be found here: https://cernbox.cern.ch/index.php/s/uUi31McesqajCR6
 
-SLR stands for: "SuperLogic Region". Represent a "half card".
+_(SLR stands for: "SuperLogic Region". Represent a "half card".)_
 
 1. **RM5 configs, ONLY compatible with firmware 2**:
    1. [rm5-emu-5links-slr1](https://cernbox.cern.ch/index.php/s/WErCHcdi5KoE8ci) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
