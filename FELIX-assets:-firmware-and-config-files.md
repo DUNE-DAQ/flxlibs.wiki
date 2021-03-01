@@ -8,7 +8,7 @@ Commit hashes, build timestamps can be found based on the name and in the firmwa
    2. Built-in JumboBlock/Superchunk support,
    3. Contains AMD EPYC architecture specific fixes
 
-## Register Map Configuration files
+## Register Map configuration files
 The location of configuration files for elinks and emulators can be found here: https://cernbox.cern.ch/index.php/s/uUi31McesqajCR6
 
 1. **RM5 configs, ONLY compatible with firmware 2**:
