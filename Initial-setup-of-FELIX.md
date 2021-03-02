@@ -42,7 +42,8 @@ This documentation assumes that you are using an FLX-712 card, on a Linux CentOS
    The driver has 3 main kernel modules: `io_rcc`, `cmem_rcc` and `flx`. All three needs to show meaningful output, without errors, on the 
    status output.
 
-6. Acquire the FELIX software suite with the appropriate version that is usable with your loaded firmware and driver, then ensure that low-level functionalities work as expected. Preferably, acquire all the following tools' output:
+6. Acquire the FELIX software suite with the appropriate version that is usable with your loaded firmware and driver, then ensure that low-level functionalities work as expected. One can use the `felix` DUNE DAQ external package that contains these low level tools. 
+Preferably, acquire all the following tools' output:
 
     * flx-info
     * flx-init
