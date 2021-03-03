@@ -8,6 +8,7 @@ Manuals and instructions included here are:
 
 * [[Initial setup of FELIX|Initial setup of FELIX]]
 * [[FELIX assets]]: available resources
+* [[Local driver]]: TBA
 * [[Configure the FELIX card]]
 
 ## Developer instructions
