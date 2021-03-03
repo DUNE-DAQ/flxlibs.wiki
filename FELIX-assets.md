@@ -2,7 +2,7 @@
 Hosts with a FELIX card are the following:
 * **CERN NP04**
    * np04-srv-028 - Hosting 2 FELIX cards (*Stays on RM4 FELIX for now*) (Intel Cascade Lake Gold)
-   * np04-srv-029 - Moving to firmware RM5 (p2) soon! (Intel Cascade Lake Gold) 
+   * np04-srv-029 - RM5 based test platform (Intel Cascade Lake Gold) 
    * np04-srv-030 - Moving to firmware RM5 (p2) soon! (Intel Cascade Lake Silver)
 
 * **CERN DT-DI DAQ-lab**
