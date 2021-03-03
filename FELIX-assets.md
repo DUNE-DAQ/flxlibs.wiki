@@ -23,3 +23,9 @@ This section describes which DUNE-DAQ software and `flxlibs` version are compati
    | DUNE-DAQ      | flxlibs       | `felix` external | Firmware     | Configuration |
    |:-------------:|:-------------:|:----------------:|:------------:|:-------------:|
    |  v2.4.0       | develop       | v1_1_0 e19:prof  | RM5 (2.)     | 1.1 & 1.2     |
+
+## FELIX apparatus and availability
+* NP04
+   * np04-srv-028 - Hosting 2 FELIX cards (*Still on RM4 FELIX Assets*) (Intel Cascade Lake Gold)
+   * np04-srv-029 - FELIX card host (Intel Cascade Lake Gold)
+   * np04-srv-030 - FELIX card host (Intel Cascade Lake Silver)
