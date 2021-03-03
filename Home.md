@@ -13,3 +13,8 @@ Manuals and instructions included here are:
 ## Developer instructions
 * [[FELIX Software Suite hack]]
 
+## FELIX apparatus and availability
+* NP04
+   * np04-srv-028 - Hosting 2 FELIX cards (*Still on RM4 FELIX Assets*) (Intel Cascade Lake Gold)
+   * np04-srv-029 - FELIX card host (Intel Cascade Lake Gold)
+   * np04-srv-030 - FELIX card host (Intel Cascade Lake Silver)
