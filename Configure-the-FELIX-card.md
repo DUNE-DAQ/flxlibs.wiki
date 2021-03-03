@@ -15,7 +15,7 @@ From this point, the FELIX dataflow can be started, and `flxlibs` modules can re
 
     flxlibs_test_cardwrapper
 
-The expected output is similar to the following:
+The expected output is something similar to the following:
 
 ```
 (dbt-pyvenv) [epdtdi@epdtdi104 minidaqapp]$ flxlibs_test_cardwrapper 
