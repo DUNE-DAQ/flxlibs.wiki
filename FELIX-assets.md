@@ -28,8 +28,8 @@ _(SLR stands for: "SuperLogic Region", which represent a "half" physical card a.
 The location of configuration files for elinks and emulators can be found here: https://cernbox.cern.ch/index.php/s/uUi31McesqajCR6
 
 1. **RM5 configs, ONLY compatible with firmware 2**:
-   1. [rm5-emu-5links-slr1](https://cernbox.cern.ch/index.php/s/WErCHcdi5KoE8ci) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
-   2. [rm5-emu-5links-slr2](https://cernbox.cern.ch/index.php/s/WMy1ekVHm9ceGGs) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
+   1. [rm5-emu-5links-slr1](https://cernbox.cern.ch/index.php/s/o1u6HLtpS6yC0OZ/download) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
+   2. [rm5-emu-5links-slr2](https://cernbox.cern.ch/index.php/s/tUSn0gjehHfvca7/download) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
 
 ## Compatibility list
 This section describes which DUNE-DAQ software and `flxlibs` version are compatible with which firmware and configuration set.
