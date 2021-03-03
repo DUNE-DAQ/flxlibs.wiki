@@ -4,7 +4,7 @@ This short manual assumes:
 
 If the card is programmed with the firmware and the SLR config files are successfully verified, one can do the following from the cloned repository's directory:
     
-    ./scripts/ccm-scripts/init.sh <physical-card-id>
+    ./scripts/ccm-scripts/init.sh <physical-card-id> # card IDs start from 0
     ./scripts/ccm-scripts/linkconfig.sh <physical-card-id> /tmp/<slr1-config-file> /tmp/<slr2-config-file>
     
 In case you want to enable the emulator in the FELIX, make sure that the SLR config files contain EMU config. After that, you also need to:
