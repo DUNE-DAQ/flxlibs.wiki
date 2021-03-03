@@ -1,3 +1,15 @@
+## FELIX apparatus and availability
+Hosts with a FELIX card are the following:
+* NP04
+   * np04-srv-028 - Hosting 2 FELIX cards (*Stays on RM4 FELIX for now*) (Intel Cascade Lake Gold)
+   * np04-srv-029 - Moving to firmware p2 soon! (Intel Cascade Lake Gold) 
+   * np04-srv-030 - Moving to firmware p2 soon! (Intel Cascade Lake Silver)
+* CERN EP-DT-DI DAQ-lab
+   * epdtdi104 - RM5 development platform (Intel Cascade Lake Gold - with NVMe-s and PMEM)
+   * epdtdi105 - RM5 development platform (AMD EPYC - with PCIe SSDs and NVMe-s) 
+* Bristol Lab
+   * ??? - (Host with WIB to FELIX connectivity)
+
 ## Currently used FELIX firmware versions
 Commit hashes, build timestamps can be found based on the name and in the firmware itself.
 
@@ -15,7 +27,7 @@ The location of configuration files for elinks and emulators can be found here: 
 
 1. **RM5 configs, ONLY compatible with firmware 2**:
    1. [rm5-emu-5links-slr1](https://cernbox.cern.ch/index.php/s/WErCHcdi5KoE8ci) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
-   2. [rm5-emu-5links-slr2](https://cernbox.cern.ch/index.php/s/WMy1ekVHm9ceGGs) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fenout selector unlocked, toggle possible between real and EMU data.)
+   2. [rm5-emu-5links-slr2](https://cernbox.cern.ch/index.php/s/WMy1ekVHm9ceGGs) - Enables on SLR 5 x FM links and uploads 464B, 1Idle, Incremental pattern emulation. (Fanout selector unlocked, toggle possible between real and EMU data.)
 
 ## Compatibility list
 This section describes which DUNE-DAQ software and `flxlibs` version are compatible with which firmware and configuration set.
@@ -23,9 +35,3 @@ This section describes which DUNE-DAQ software and `flxlibs` version are compati
    | DUNE-DAQ      | flxlibs       | `felix` external | Firmware     | Configuration |
    |:-------------:|:-------------:|:----------------:|:------------:|:-------------:|
    |  v2.4.0       | develop       | v1_1_0 e19:prof  | RM5 (2.)     | 1.1 & 1.2     |
-
-## FELIX apparatus and availability
-* NP04
-   * np04-srv-028 - Hosting 2 FELIX cards (*Still on RM4 FELIX Assets*) (Intel Cascade Lake Gold)
-   * np04-srv-029 - FELIX card host (Intel Cascade Lake Gold)
-   * np04-srv-030 - FELIX card host (Intel Cascade Lake Silver)
