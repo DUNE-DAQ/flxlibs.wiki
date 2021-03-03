@@ -7,7 +7,7 @@ The [FELIX installation wiki page](https://github.com/DUNE-DAQ/flxlibs/wiki/Init
 Manuals and instructions included here are:
 
 * [[Initial setup of FELIX|Initial setup of FELIX]]
-* [[FELIX assets: firmware and config files]]
+* [[FELIX assets]: firmware and config files]
 * [[Configure the FELIX card]]
 
 ## Developer instructions
