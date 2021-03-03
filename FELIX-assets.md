@@ -1,6 +1,6 @@
 ## FELIX apparatus and availability
 Hosts with a FELIX card are the following:
-* **NP04**
+* **CERN NP04**
    * np04-srv-028 - Hosting 2 FELIX cards (*Stays on RM4 FELIX for now*) (Intel Cascade Lake Gold)
    * np04-srv-029 - Moving to firmware p2 soon! (Intel Cascade Lake Gold) 
    * np04-srv-030 - Moving to firmware p2 soon! (Intel Cascade Lake Silver)
