@@ -1,5 +1,5 @@
 This short manual assumes:
-* That you have low-level FELIX tools in `$PATH`. (The `dbt-setup-runtime-environment` should take care of that if `flxlibs` is present in your `dbt-settings`. 
+* That you have low-level FELIX tools in `$PATH`. The `dbt-setup-runtime-environment` should take care of that if `flxlibs` is present in your `dbt-settings`. 
 * That SuperLogic Region (SLR) configuration files `<slr1-config-file>` and `<slr2-config-file>` are downloaded to `/tmp`, and the card is programmed with a compatible firmware. The viable combinations can be found under the [FELIX Assets Wiki](https://github.com/DUNE-DAQ/flxlibs/wiki/FELIX-assets:-Firmware-and-config-files).
 
 If the card is programmed with the firmware and the SLR config files are successfully verified, one can do the following from the cloned repository's directory:
