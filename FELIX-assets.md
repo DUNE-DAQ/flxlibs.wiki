@@ -1,5 +1,5 @@
 ## FELIX apparatus and availability
-Hosts with a FELIX card are the following:
+Testing and development hosts with a FELIX card are the following:
 * **CERN NP04**
    * np04-srv-028 - Hosting 2 FELIX cards (*Stays on RM4 FELIX for now*) (Intel Cascade Lake Gold)
    * np04-srv-029 - RM5 based test platform (Intel Cascade Lake Gold) 
