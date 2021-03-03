@@ -8,7 +8,7 @@ Commit hashes, build timestamps can be found based on the name and in the firmwa
    2. Built-in JumboBlock/Superchunk support,
    3. Contains AMD EPYC architecture specific fixes
 
-## Register Map configuration files
+## Register Map configuration files (SLR config files)
 The location of configuration files for elinks and emulators can be found here: https://cernbox.cern.ch/index.php/s/uUi31McesqajCR6
 
 _(SLR stands for: "SuperLogic Region". Represent a "half card".)_
