@@ -6,8 +6,8 @@ Hosts with a FELIX card are the following:
    * np04-srv-030 - Moving to firmware RM5 (p2) soon! (Intel Cascade Lake Silver)
 
 * **CERN DT-DI DAQ-lab**
-   * epdtdi104 - RM5 development platform (Intel Cascade Lake Gold with PMEM and NVMe)
-   * epdtdi105 - RM5 development platform (AMD EPYC with PCIe SSD and NVMe)
+   * epdtdi104 - RM5 based development platform (Intel Cascade Lake Gold with PMEM and NVMe)
+   * epdtdi105 - RM5 based development platform (AMD EPYC with PCIe SSD and NVMe)
 
 * **Bristol Lab**
    * ??? - (Host with WIB to FELIX connectivity)
