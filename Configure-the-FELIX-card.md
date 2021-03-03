@@ -11,4 +11,9 @@ In case you want to enable the emulator in the FELIX, make sure that the SLR con
 
     ./scripts/ccm-scripts/femu-enable.sh <physical-card-id>
 
-From this point, the FELIX dataflow can be started, and `flxlibs` modules can read the memory blocks that contain data produced by the FELIX card.
+From this point, the FELIX dataflow can be started, and `flxlibs` modules can read the memory blocks that contain data produced by the FELIX card. In order to be sure that the configuration step was successful, one can try to run the `CardWrapper` test app:
+
+    flxlibs_test_cardwrapper
+
+The expected output is similar to the following:
+``
