@@ -6,10 +6,10 @@ The [FELIX installation wiki page](https://github.com/DUNE-DAQ/flxlibs/wiki/Init
 ## User instructions
 Manuals and instructions included here are:
 
-* [[Initial setup of FELIX|Initial setup of FELIX]]
-* [[FELIX assets]]: available resources
-* [[Local driver]]: TBA
-* [[Configure the FELIX card]]
+1. [[Initial setup of FELIX|Initial setup of FELIX]]
+2. [[FELIX assets]]: available resources
+3. [[Local driver]]: TBA
+4. [[Configure the FELIX card]]
 
 ## Developer instructions
 * [[FELIX Software Suite hack]]
