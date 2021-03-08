@@ -2,7 +2,7 @@
 In order to ensure absolute consistency with the software externals, the DUNE readout external packages from the ATLAS FELIX Software Suite are built in-house and deployed as external products. Hence the reason, the driver being a foundation that connects firmware with software, it is also part of this product.
 
 ## How to build and start it
-With sudo rights one needs to do the following steps:
+With `sudo` rights or as `root` one needs to do the following steps:
 ```
 mkdir /opt/felix
 cp -r /cvmfs/dune.opensciencegrid.org/dunedaq/DUNE/products_dev/felix/v1_1_0 /opt/felix/
