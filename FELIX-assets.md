@@ -1,16 +1,18 @@
 ## FELIX apparatus and availability
 Testing and development hosts with a FELIX card are the following:
 * **CERN NP04**
-   * np04-srv-028 - Hosting 2 FELIX cards (*Stays on RM4 FELIX for now*) (Intel Cascade Lake Gold)
+   * np04-srv-028 - RM5 based test platform & hosting 2 FELIX cards (Intel Cascade Lake Gold, SNC2)
    * np04-srv-029 - RM5 based test platform (Intel Cascade Lake Gold) 
    * np04-srv-030 - RM5 based test platform (Intel Cascade Lake Silver)
 
 * **CERN DT-DI DAQ-lab**
-   * epdtdi104 - RM5 based development platform (Intel Cascade Lake Gold with PMEM and NVMe)
+   * epdtdi104 - RM5 based development platform (Intel Cascade Lake Gold, SNC2, with PMEM and NVMe)
    * epdtdi105 - RM5 based development platform (AMD EPYC with PCIe SSD and NVMe)
 
 * **Bristol Lab**
    * ??? - (Host with WIB to FELIX connectivity)
+
+_SNC stands for: Sub-NUMA Clustering. SNC2 means 2 cluster per socket._
 
 ## Currently used FELIX firmware versions
 Commit hashes, build timestamps can be found based on the name and in the firmware itself.
