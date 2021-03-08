@@ -9,6 +9,7 @@ cp -r /cvmfs/dune.opensciencegrid.org/dunedaq/DUNE/products_dev/felix/v1_1_0 /op
 cd /opt/felix/v1_1_0/Linux64bit+3.10-2.17-e19-prof/drivers_rcc/src/
 make -j
 cd ../script
+sed -i 's/gfpbpa_size=4096/gfpbpa_size=8192/g' ./drivers_flx_local
 ./drivers_flx_local start
 ```
 
