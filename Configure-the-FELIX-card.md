@@ -45,3 +45,5 @@ The critical part that indicates success is the following:
 2021-Mar-03 20:47:43,427 LOG [main(...) at test_cardwrapper_app.cxx:82]   elink(192): 1153434
 2021-Mar-03 20:47:43,427 LOG [main(...) at test_cardwrapper_app.cxx:82]   elink(256): 1153433
 ```
+
+If you observe different values, the EMU data might not be configured properly.
