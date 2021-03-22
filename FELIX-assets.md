@@ -12,7 +12,7 @@ Testing and development hosts with a FELIX card are the following:
 * **Bristol Lab**
    * ??? - (Host with WIB to FELIX connectivity)
 
-_DS stands for: Dual Socket with 2 CPUs__
+_DS stands for: Dual Socket with 2 CPUs_
 _SNC stands for: Sub-NUMA Clustering. SNC2 means 2 cluster per socket._
 
 ## Currently used FELIX firmware versions
