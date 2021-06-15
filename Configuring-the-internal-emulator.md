@@ -49,5 +49,5 @@ Opened FLX-device 0, firmw FLX712-FM-6chan-1910282359-GIT:dune/v1./358, trailer=
 -> Data checked: Blocks 1073683, Errors: header=0 trailer=0
 Exiting..
 ```
-you can see Recvd [MB/s] is around 800 due to only one elink was enabled.
+you can see Recvd [MB/s] is around 800 due to only one elink was enabled. The output can be analysed using _edump_ or decoding the binary file.
  
