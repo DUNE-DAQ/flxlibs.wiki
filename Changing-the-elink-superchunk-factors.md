@@ -35,7 +35,7 @@ and you will get an output similar to:
 
 To change the register values run `flx-config set` for each register listed above so changing the first superchunk factor to 0x0c:
 ```
-flx-config set SUPER_CHUNK_FACTOR_LINK_00=0x05
+flx-config set SUPER_CHUNK_FACTOR_LINK_00=0x0c
 ```
 
 and then rerun `flx-config list | grep SUPER` to check all the values changed. The superchunk factor is changed to 0x0c as the readout software is prepared to receive chunks with an aggregation factor of 12.
