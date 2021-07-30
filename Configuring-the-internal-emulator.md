@@ -1,30 +1,46 @@
 This is a short set of instruction to exercise the internal FLX emulator:
 * After this you will know how to manipulate the internal emulator, load and verify some data coming out of it.
 
-You should already have: 
-* Low-level FELIX tools in `$PATH`. The `dbt-setup-runtime-environment` should take care of that if `flxlibs` is present in your `dbt-settings`. 
-* FLX configured according to instructions here:[Configure the FELIX card](https://github.com/DUNE-DAQ/flxlibs/wiki/Configure-the-FELIX-card).
- 
+You either use the felix UPS product in the dune-daq software or a custom build of the felix software suite provided by ATLAS tDAQ.
+
+To use the ups product make sure to setup your DUNE-DAQ workspace following the instructions [https://github.com/DUNE-DAQ/minidaqapp/wiki/Instructions-for-setting-up-a-v2.6.0-development-environment](here).
+
+You also need to make sure that the felix ups product is part of dbt-settings e.g. `"felix  v1_1_2  e19:prof"`
+in `dune_externals`.
+
+then run:
+```
+dbt-workarea-env
+```
+
+to setup the workspace including the ups product.
+
+---
+
 By default all e-links and emulator are disabled when programming the FELIX, so you will need to enable them each time you re-program the card. You can do this by either using `flx-config` or using FLX tool _elinkconfig_. You can enable e-links (make sure they are set to FULLMODE), configure the emulator or load a generated config file.
 
-**An important thing to remember here is if you don't have at least one elink enabled, the emulator will not receive/transmit any data. The data rate will be proportional to the number of links enabled.**
+**Note to use the internal emulator make sure at least one elink is enabled for the specific SLR. The data rate will be proportional to the number of links enabled.**
 
-You can toggle the emulator on or off using the following commands:
+Make sure the emulator is enabled using the following command:
 ```
-femu -d <device number, 0 or 1> -n/e < to toggle the emulator>
+femu -d <device number, 0 or 1> -n/e < disable/enable the emulator>
 ```
 for more options:
 ```
 femu --help
 ```
-To load the emulator:
 
+To upload a configuration file to the emulator:
 ```
-flx-config -d <device number, 0 or 1> load <pre-generated file>
+flx-config -d <device number, 0 or 1> load <config file>
 ```
+---
 
-The pre-generated files ( with suffix _emuconfig_ ) are listed here:[dtp-patterns/EMUInput](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns/-/tree/master/EMUInput).
+Configuration files which allows the emulator to play 64 wib frames in 33b format can be found here :[dtp-patterns/EMUInput](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns/-/tree/master/EMUInput).
 
+To generate more simple configurations, you can run the emuConfigGen app in flxlibs (to be done)
+
+---
 The output then can be checked with the following command:
 ```
 fdaq -d <device number, 0 or 1> -t 5 <no. of seconds to run> -e <enable internal emulator> file_name.bin < binary output file optional>
