@@ -23,7 +23,7 @@ To load the emulator:
 flx-config -d <device number, 0 or 1> load <pre-generated file>
 ```
 
-The pre-generated files ( with suffix _emuconfig_ ) are listed here:[dtp-patterns](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns).
+The pre-generated files ( with suffix _emuconfig_ ) are listed here:[dtp-patterns/EMUInput](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns/-/tree/master/EMUInput).
 
 The output then can be checked with the following command:
 ```
