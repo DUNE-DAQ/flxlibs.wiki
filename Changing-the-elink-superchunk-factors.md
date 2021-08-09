@@ -15,9 +15,9 @@ to setup the workspace including the ups product.
 In order to enable links, the corresponding registers need to be set: `DECODING_LINK00_EGROUP0_CTRL_EPATH_ENA`, where LINK marks the link identifier. In order to enable the 10 links on the card (5-5 on the 2 SLRs), do this:
 
 ```
-for i in $(seq 0 4); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done`
-for i in $(seq 6 9); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done
-for i in $(seq 10 11); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done
+for i in $(seq 0 4); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
+for i in $(seq 6 9); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
+for i in $(seq 10 11); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
 ```
 
 Now you can check the superchunk factor for each elink by listing the register values using `flx-config`:
