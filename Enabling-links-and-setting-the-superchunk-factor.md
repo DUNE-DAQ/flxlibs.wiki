@@ -33,11 +33,10 @@ and you will get an output similar to:
 ...
 ```
 
-To change the register values run `flx-config set` for each register listed above so changing the first superchunk factor to 0x0c:
+Be careful, as these register are SuperLogic Region (SLR) based! To change the register values for factor 12, for both SLRs' first 10 virtual links, run the following:
 ```
-for i in $(seq 0 4); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
-for i in $(seq 6 9); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
-for i in $(seq 10 11); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_${i}=0x0c; done;
+for i in $(seq 0 9); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
+for i in $(seq 0 9); do flx-config -d 1 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
 
 ```
 
