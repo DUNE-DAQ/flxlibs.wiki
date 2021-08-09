@@ -34,7 +34,6 @@ and you will get an output similar to:
 
 To change the register values run `flx-config set` for each register listed above so changing the first superchunk factor to 0x0c:
 ```
-flx-config set SUPER_CHUNK_FACTOR_LINK_00=0x0c
 for i in $(seq 0 4); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
 for i in $(seq 6 9); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
 for i in $(seq 10 11); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_${i}=0x0c; done;
