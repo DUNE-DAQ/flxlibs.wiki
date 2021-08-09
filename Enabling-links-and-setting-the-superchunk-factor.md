@@ -18,6 +18,7 @@ In order to enable links, the corresponding registers need to be set: `DECODING_
 for i in $(seq 0 4); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
 for i in $(seq 6 9); do flx-config -d 0 set DECODING_LINK0${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
 for i in $(seq 10 11); do flx-config -d 0 set DECODING_LINK${i}_EGROUP0_CTRL_EPATH_ENA=1; done;
+
 ```
 
 Now you can check the superchunk factor for each elink by listing the register values using `flx-config`:
@@ -37,6 +38,7 @@ To change the register values run `flx-config set` for each register listed abov
 for i in $(seq 0 4); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
 for i in $(seq 6 9); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_0${i}=0x0c; done;
 for i in $(seq 10 11); do flx-config -d 0 set SUPER_CHUNK_FACTOR_LINK_${i}=0x0c; done;
+
 ```
 
 and then rerun `flx-config list | grep SUPER` to check all the values changed. The superchunk factor is changed to 0x0c as the readout software is prepared to receive chunks with an aggregation factor of 12.
