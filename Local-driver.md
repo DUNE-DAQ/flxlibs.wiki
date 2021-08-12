@@ -15,4 +15,6 @@ sed -i 's/gfpbpa_size=4096/gfpbpa_size=8192/g' ./drivers_flx_local
 ./drivers_flx_local status
 ```
 
+Explain what should be seen and what is correct and what not to worry about.
+
 This step will be automated in the future.
