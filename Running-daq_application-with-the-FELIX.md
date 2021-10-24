@@ -1,33 +1,33 @@
-tested with dunedaq-v2.8.0*
+*tested with dunedaq-v2.8.0*
 
-First ensure you have setup your dune-daq environemnt and have run `dbt-workarea-env`. To get a set of WIB frames with meaningful hits (not just incremental values), clone the dtp-pattern repository.
+First ensure you have setup your dune-daq environemnt and have run `dbt-workarea-env`. To get a set of dataflow patterns (WIB frames with meaningful hits), clone the dtp-patterns repository into your work area:
 
 ```bash
 git clone https://gitlab.cern.ch/dune-daq/readout/dtp-simulation.git
 ```
 
-Ensure the emulators are enabled:
+Ensure the internal emulators are enabled:
 
 ```bash
 femu -d 0 -e
 femu -d 1 -e
 ```
 
-then load the emulator with the pattern file:
+Then load the emulator with the pattern file:
 
-```
+```bash
 flx-config -d 0 load dtp-patterns/EMUInput/<name of emulator file>
 ```
 
-A description of each configuration can be found in the dtp-patterns readme.
+Note a description of each configuration can be found in the dtp-patterns [readme](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns).
 
-Now create a daq-application config file:
+Now create a `daq_application` config file:
 
 ```bash
 python -m flxlibs.app_confgen -n 10 -x felix-app.json
 ```
 
-where in this example we set the number of input sources to 10 and to readout from the FELIX card.
+where in this example we set the number of input sources to 10 and enable readout from the FELIX card.
 
 then run the application
 
@@ -48,7 +48,7 @@ stop
 
 The `record` command will dump the output of `daq-application` to an output file per input source:
 
-```
+```bash
 ls -lah output_*
 -rw-r--r--. 1 epdtdi epdtdi 713M Oct 22 16:11 output_0.out
 -rw-r--r--. 1 epdtdi epdtdi 729M Oct 22 16:11 output_1.out
@@ -63,3 +63,5 @@ ls -lah output_*
 ```
 
 Note these files will be overwritten so make sure to rename or move them before running different configurations.
+
+*Tip: the contents of a file can be printed to the terminal using `hexdump`*
