@@ -3,7 +3,7 @@
 First ensure you have setup your dune-daq environemnt and have run `dbt-workarea-env`. To get a set of dataflow patterns (WIB frames with meaningful hits), clone the dtp-patterns repository into your work area:
 
 ```bash
-git clone https://gitlab.cern.ch/dune-daq/readout/dtp-simulation.git
+git clone https://gitlab.cern.ch/dune-daq/readout/dtp-patterns.git
 ```
 
 Ensure the internal emulators are enabled:
