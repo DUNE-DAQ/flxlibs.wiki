@@ -17,6 +17,7 @@ Then load the emulator with the pattern file:
 
 ```bash
 flx-config -d 0 load dtp-patterns/EMUInput/<name of emulator file>
+flx-config -d 1 load dtp-patterns/EMUInput/<name of emulator file>
 ```
 
 Note a description of each configuration can be found in the dtp-patterns [readme](https://gitlab.cern.ch/dune-daq/readout/dtp-patterns).
