@@ -66,7 +66,7 @@ To readout data from FELIX playing pattern file FixedHits_A from the internal em
 
 If the test ran successfully then you should see an output binary file containing ADC data readout by the FELIX.
 
-### Readout ADC+TP data with `fdaq`:
+### Readout ADC data with `nanorc`:
 
 First you must create a minidaq configuration capable of reading out raw data from a real FELIX card. *It is ususally best to do this in a new directory as a lot of output files can be produced and replaced without warning*
 
