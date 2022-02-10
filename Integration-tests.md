@@ -78,7 +78,7 @@ python -m minidaqapp.nanorc.mdapp_multiru_gen -f -e -n 1 --enable-raw-recording 
 
 which will create minidaq configuration files in the directory `mdapp`, for one link.
 
-**To enable raw recording during readout you need the file record_cmd.json in your directory.**
+***To enable raw recording during readout you need the file record_cmd.json in your directory, otherwise no data is recorded in the binary files.***
 
 To readout raw ADC data with the dunedaq software run the following test script:
 
