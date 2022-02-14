@@ -80,7 +80,7 @@ dbt-workarea-env
 source dtp-controls/env.sh
 ```
 
-## Running tests
+## Running tests without hitfinding
 
 ***Note all scripts will test the low level tools from the software suite***
 
@@ -129,7 +129,34 @@ e.g.
 
 you should see output files produced (one per link), trigger records in .hdf5 file format, info files and log files per application module.
 
+## Running tests with hitfinding
+The following tests assume you have followed setup in the **DTP software** section.
+### Test low levels tools and readout ADC+TP data with `fdaq`:
+To readout data from FELIX playing pattern file FixedADC_A from the internal emulator and hitfinding:
+
+```bash
+./run_test_fdaq_hf.sh
+```
+
+If the test ran successfully then you should see an output binary file containing ADC data readout by the FELIX and an additional binary file containing the TP data readout by the FELIX.
+Alternatively, you can run the same test except play data from the wibulator:
+
+```bash
+./run_test_fdaq_wib.sh
+```
+
+If the test ran successfully then you should only see an output binary file containing the TP data readout by the FELIX.
+
+### Test low level tools and run `test_tp_elinkhandler_app`
+To run low level tools and `test_tp_elinkhandler_app` run the script:
+
+```bash
+./run_test_tp_elinkhandler.sh
+```
+
+This test will produce an output log file of the test app, and will dump some TP data in a binary file.
+
+### Readout ADC + TP data with `nanorc`:
+**TBD**
+
 ***Need to upload test scripts and record_cmd.json***
-
-***Need to include instructions for testing hitfinding with low level tools***
-
