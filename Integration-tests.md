@@ -44,7 +44,41 @@ Clone dtp-pattens in your working directory, a repository containing fake data p
 git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/dtp-patterns.git
 ```
 
+### DTP software:
+To test hitfinding with the appropriate firmware, `dtp-controls` and `wupper-toybox` are needed to control the TPG (***Note `wupper-toybox` to be replaced with `DUNE-DAQ/uhallibs`***).
 
+In your `sourcecode` directory, clone `wupper-toybox`:
+
+```bash
+git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/wupper-toybox.git
+```
+
+and make a clean build of the dunedaq software:
+
+```bash
+dbt-build.sh -c
+```
+
+Next, clone `dtp-controls` in the working directory:
+
+```bash
+git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/dtp-controls.git -b aearle/felixSupport
+```
+
+to begin using `dtp-controls`:
+
+```bash
+source dtp-controls/env.sh
+```
+
+Each time you open a new session, alongside setting up the dunedaq environment you must also setup `dtp-controls`, so the full set of startup commands are:
+
+```bash
+source /cvmfs/dunedaq.opensciencegrid.org/setup_dunedaq.sh
+setup_dbt dunedaq-v2.8.2
+dbt-workarea-env
+source dtp-controls/env.sh
+```
 
 ## Running tests
 
@@ -67,6 +101,7 @@ To readout data from FELIX playing pattern file FixedHits_A from the internal em
 If the test ran successfully then you should see an output binary file containing ADC data readout by the FELIX.
 
 ### Readout ADC data with `nanorc`:
+**Note to use nanorc properly you must be able to ssh to localhost without a password**
 
 First you must create a minidaq configuration capable of reading out raw data from a real FELIX card. *It is ususally best to do this in a new directory as a lot of output files can be produced and replaced without warning*
 
