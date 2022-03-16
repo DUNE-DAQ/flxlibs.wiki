@@ -1,5 +1,40 @@
 ## Initial setup
 
+### Firmware:
+Download a copy of the FELIX firmware [here](https://dune-fw.web.cern.ch/dune-fw/?dir=felix-pie/tags/v2.0.0/latest).
+
+*Note, to get the 10 link build with the TPG firmware download the file starting with `flx712-dune-ipbus-pod-10hf`*
+
+To program the FELIX card, you can use Vivado if you have not setup a dunedaq envirnomnent (see below), otherwise, you can use the low level tool `fflashprog` to flash the correct partition on the card. Each method uses a different file type, both of which are provided in the download.
+
+#### Vivado:
+To program with Vivado, you need to ensure you have X-11 forwarding or a VNC if you are connecting to the machine remotely, a copy of the .bit file of the firmware and can run as `sudo` or `root` on the machine you are working on. Run vivado:
+```bash
+vivado
+``` 
+
+and a GUI should appear, under Tasks select the option "Open Hardware Manager", then "tools" -> "open new target". This will open a window where you can connect to hardware locally or via a remote server. Assuming this is the machine with the FELIX card installed connect to local server and in the next window look for a hardware device (bottom table) with the device name including `xkcu115`. Click next then finish. You should see the device appear on the hardware tab on the left. Now click "tools" -> "program device" -> "xkcu115" and then specify the bitstream (.bit) file and click program. I the programming worked then you should see no errors in the tcl console (some warnings may appear but can be ingored), and now you can close vivado and reboot the machine:
+
+```bash
+sudo reboot
+```
+
+#### `fflashprog`:
+To program with `fflashprog` ensure you have a copy of the .mcs file of the firmware, already have a working dunedaq environment or a copy of the low level tools and can run as `sudo` or `root` on the machine you are working on. Then run the commands:
+
+```bash
+fflashprog -c 0 -f 3 <.mcs file to program> prog
+```
+to program the FELIX card (card number denoted by `-c`). Then to check if the firmware is programmed with the correct firmware:
+```bash
+fflashprog -c 0 -f 3 <.mcs file to program>
+```
+Finally reboot the machine with the FELIX card:
+```bash
+sudo reboot
+```
+*Note, the -f command indicates which partition to program, if programming on partition 3 doesn't work, run `flx-info` to get the correct partition number or program the card using vivado.*
+
 ### Drivers:
 
 To install drivers for the FELIX card follow the instructions to setup local drivers:
@@ -44,7 +79,7 @@ Clone dtp-pattens in your working directory, a repository containing fake data p
 git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/dtp-patterns.git
 ```
 
-### DTP software:
+### DTP software (only for dunedaq versions less then v2.9.0):
 To test hitfinding with the appropriate firmware, `dtp-controls` and `wupper-toybox` are needed to control the TPG (***Note `wupper-toybox` to be replaced with `DUNE-DAQ/uhallibs`***).
 
 In your `sourcecode` directory, clone `wupper-toybox`:
