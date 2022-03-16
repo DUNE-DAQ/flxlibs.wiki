@@ -70,7 +70,8 @@ then it has successfully worked, if you see errors, then reboot the machine and 
 
 ### DUNEDAQ software:
 
-First ensure you have setup a dunedaq-v2.8.2 enivronmet, following these instructions: https://github.com/DUNE-DAQ/minidaqapp/wiki/Instructions-for-setting-up-a-v2.8.2-development-environment
+First ensure you have setup a dunedaq enivronmet, following these instructions:
+[https://dune-daq-sw.readthedocs.io/en/latest/packages/daq-buildtools/#running-a-release-from-cvmfs](https://dune-daq-sw.readthedocs.io/en/latest/packages/daq-buildtools/#running-a-release-from-cvmfs)
 
 
 Clone dtp-pattens in your working directory, a repository containing fake data patterns to test with the FELIX:
