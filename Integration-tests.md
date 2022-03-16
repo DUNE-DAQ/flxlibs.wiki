@@ -80,7 +80,7 @@ Clone dtp-pattens in your working directory, a repository containing fake data p
 git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/dtp-patterns.git
 ```
 
-### DTP software (only for dunedaq versions less then v2.9.0):
+### DTP software (only for dunedaq versions less then v2.10.0):
 To test hitfinding with the appropriate firmware, `dtp-controls` and `wupper-toybox` are needed to control the TPG (***Note `wupper-toybox` to be replaced with `DUNE-DAQ/uhallibs`***).
 
 In your `sourcecode` directory, clone `wupper-toybox`:
