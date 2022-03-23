@@ -1,4 +1,10 @@
 ## Initial setup
+---
+### Bash script to run integration tests with `fdaq` and hitfinding enabled
+
+[bash script to run fadaq with hitfinding enabled](files/run_test_fdaq_hf.sh)
+
+---
 
 ### Firmware:
 Download a copy of the FELIX firmware [here](https://dune-fw.web.cern.ch/dune-fw/?dir=felix-pie/tags/v2.0.0/latest).
