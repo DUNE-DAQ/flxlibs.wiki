@@ -10,7 +10,7 @@ Testing and development hosts with a FELIX card are the following:
    * epdtdi105 - RM5 based development platform (DS AMD EPYC with PCIe SSD and NVMe)
 
 * **Bristol Lab**
-   * ??? - (Host with WIB to FELIX connectivity)
+   * bill.phy.bris.ac.uk - (SS Intel Cascade Lake Bronze, with WIB to FELIX connectivity)
 
 _DS stands for: Dual Socket with 2 CPUs_
 
