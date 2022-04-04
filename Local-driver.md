@@ -10,6 +10,10 @@ cd /opt/felix/Linux64bit+3.10-2.17-e19-prof/drivers_rcc/src/
 make -j
 cd ../script
 sed -i 's/gfpbpa_size=4096/gfpbpa_size=8192/g' ./drivers_flx_local
+```
+
+And how to start it \:
+```
 ./drivers_flx_local stop
 ./drivers_flx_local start
 ./drivers_flx_local status
