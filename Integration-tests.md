@@ -147,7 +147,7 @@ to test receiving data over optical links you need to first run the following co
 ```
 then in a second terminal you must enable the front end device to play data (include zcu102 instructions here?). If the test is successful you should see a non-zero data rate once the front end device is configured.
 
-### test dataflow of TP links with the wibulator
+#### test dataflow of TP links with the wibulator
 First run on a SLR 0 and 1 separately:
 ```bash
 ./test-tpg-dataflow-wib-slr0.sh
@@ -160,3 +160,28 @@ Now run with both SLR's simultaneously:
 ./test-tpg-dataflow-wib.sh
 ```
 This will run `fdaq` for each SLR for 60s and as before a log file plus binary file of dumped tp's are produced.
+
+#### test dataflow of TP links with the internal FELIX emulator
+Run the bash script
+```bash
+./test-tpg-dataflow-emu.sh
+```
+this will configure the card to play data from the internal emulator, run `fdaq` then configure the hitfinding tpg in gbt mode i.e. process data from elinks. The outputs of fdaq are stored in log files. if successful you should see the data rate increase twice, once when the adc data is received and then again when the tpg is configured.
+
+#### test dataflow of TP links with optical links
+First run the bash script
+```bash
+./test-tpg-dataflow-fe.sh
+```
+then configure the front end to produce data. now in another terminal run the bash script:
+```bash
+./set_gbt.sh
+```
+which will configure the hitfinding tpg to process data from the elinks. this will produce an output file for each `fdaq` run and if you want to monitor the link processors of the tpg then run `set_gbt.sh` with these arguements instead:
+```bash
+./set_gbt.sh watch-0 # watch processor on SLR 0
+```
+```bash
+./set_gbt.sh watch-1 # watch processor on SLR 1
+```
+### test readout with DUNE-DAQ (TBD)
