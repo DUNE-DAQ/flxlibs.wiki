@@ -1,8 +1,9 @@
 ## Initial setup
 ---
-### Bash script to run integration tests with `fdaq` and hitfinding enabled
+### Integration test bash scripts
 
-[bash script to run fadaq with hitfinding enabled](files/run_test_fdaq_hf.sh)
+[tar file with integration test scripts](files/integration-test-scripts.tar.gz)
+
 
 ---
 
