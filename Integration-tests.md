@@ -123,83 +123,40 @@ dbt-workarea-env
 source dtp-controls/env.sh
 ```
 
-## Running tests without hitfinding
+## Running tests
+### test dataflow with low level tools:
 
-***Note all scripts will test the low level tools from the software suite***
-
-### Test low levels tools and readout ADC data with `fdaq`:
-
-Now you should be able to run the test script which will do the following:
-
-- low level tools `flx-reset`, `flx-init` and `flx-info`
-- enable elinks and set superchunk factor of a single link using `flx-config`
-- load the internal emulator with a fake data pattern FixedHits_A
-
-To readout data from FELIX playing pattern file FixedHits_A from the internal emulator:
-
+#### basic card communication
+run the bash script:
 ```bash
-./run_test_fdaq.sh
+./test-communication.sh
 ```
+which will test the capability to reset the state of the FELIX, monitor optical links and configuring the card e.g. enabling elinks.
 
-If the test ran successfully then you should see an output binary file containing ADC data readout by the FELIX.
-
-### Readout ADC data with `nanorc`:
-**Note to use nanorc properly you must be able to ssh to localhost without a password**
-
-First you must create a minidaq configuration capable of reading out raw data from a real FELIX card. *It is ususally best to do this in a new directory as a lot of output files can be produced and replaced without warning*
-
-To create the configuration run the command
-
+#### test dataflow of ADC links using the internal emulator
+run the bash script:
 ```bash
-python -m minidaqapp.nanorc.mdapp_multiru_gen -f -e -n 1 --enable-raw-recording mdapp
+./test-adc-dataflow-emu.sh
 ```
+which will configure the card to play data from the internal emulator on the ADC links. this will run the fdaq command for each SLR. If the test is successful you should see a non-zero data rate received by the FELIX.
 
-which will create minidaq configuration files in the directory `mdapp`, for one link.
-
-***To enable raw recording during readout you need the file record_cmd.json in your directory, otherwise no data is recorded in the binary files.***
-
-To readout raw ADC data with the dunedaq software run the following test script:
-
+#### test dataflow of ADC links with optical links
+to test receiving data over optical links you need to first run the following command:
 ```bash
-./tests/run_test_readout_ADC.sh <minidaq config directory> <run number>
+./test-adc-dataflow-fe.sh
 ```
+then in a second terminal you must enable the front end device to play data (include zcu102 instructions here?). If the test is successful you should see a non-zero data rate once the front end device is configured.
 
-e.g.
-
+### test dataflow of TP links with the wibulator
+First run on a SLR 0 and 1 separately:
 ```bash
-./tests/run_test_readout_ADC.sh mdapp 001
+./test-tpg-dataflow-wib-slr0.sh
+./test-tpg-dataflow-wib-slr1.sh
 ```
+This will run `fdaq`, then configure the firmware TPG with `hfButler.py` and then spy on the link processors. if successful you should see the link processor state change over time for ~60s. After 60s the page will stop updating and you can safely kill the process (ctrl-C). Note you will also get an output file which logs the output of `fdaq`, as well as a binary file with the dumped TP's processed by the card.
 
-you should see output files produced (one per link), trigger records in .hdf5 file format, info files and log files per application module.
-
-## Running tests with hitfinding
-The following tests assume you have followed setup in the **DTP software** section.
-### Test low levels tools and readout ADC+TP data with `fdaq`:
-To readout data from FELIX playing pattern file FixedADC_A from the internal emulator and hitfinding:
-
+Now run with both SLR's simultaneously:
 ```bash
-./run_test_fdaq_hf.sh
+./test-tpg-dataflow-wib.sh
 ```
-
-If the test ran successfully then you should see an output binary file containing ADC data readout by the FELIX and an additional binary file containing the TP data readout by the FELIX.
-Alternatively, you can run the same test except play data from the wibulator:
-
-```bash
-./run_test_fdaq_wib.sh
-```
-
-If the test ran successfully then you should only see an output binary file containing the TP data readout by the FELIX.
-
-### Test low level tools and run `test_tp_elinkhandler_app`
-To run low level tools and `test_tp_elinkhandler_app` run the script:
-
-```bash
-./run_test_tp_elinkhandler.sh
-```
-
-This test will produce an output log file of the test app, and will dump some TP data in a binary file.
-
-### Readout ADC + TP data with `nanorc`:
-**TBD**
-
-***Need to upload test scripts and record_cmd.json***
+This will run `fdaq` for each SLR for 60s and as before a log file plus binary file of dumped tp's are produced.
