@@ -1,3 +1,6 @@
+## Felix Firmware Integration Testing status
+ [flx712-2.1.0 Testing status](https://docs.google.com/spreadsheets/d/1wXz7qx9HzWGdVpDBZSh985ecvFOZMB51oAWpZzaUU-k/edit#gid=1776651850)
+
 ## Initial setup
 ---
 ### Integration test bash scripts
