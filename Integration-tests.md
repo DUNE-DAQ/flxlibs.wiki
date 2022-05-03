@@ -187,4 +187,148 @@ which will configure the hitfinding tpg to process data from the elinks. this wi
 ```bash
 ./set_gbt.sh watch-1 # watch processor on SLR 1
 ```
-### test readout with DUNE-DAQ (TBD)
+### test readout with DUNE-DAQ
+***to correctly generate the configurations a branch of flxlibs is required: `sbhuller/cardctrl-conf-fix`***
+```bash
+cd sourcecode
+git clone https://github.com/DUNE-DAQ/flxlibs.git -b sbhuller/cardctrl-conf-fix
+dbt-workarea-env
+dbt-build.py
+cd ..
+```
+#### Test ADC recording with the internal FELIX emulator
+to generate a 10 ADC link configuration run the following command:
+```bash
+python -m flxlibs.app_confgen -n 10 -t 0 -m "0-4:0-4" -e -E app_flx_10.json
+```
+where `-e` enables generation of fake timestamps when using fake data patterns and `-E` enables the internal emulator.
+Then run the following:
+```bash
+./test-communication.sh
+daq_application -c stdin://app_flx_10.json -n test_emu
+```
+once in the daq_application run the commands:
+```
+init conf start
+```
+and you should see dataflow on the datalinkhandlers. the key is to look for non-zero values in the following flags:
+```
+num_blocks_processed
+num_chunks_processed
+num_subchunks_processed
+rate_blocks_processed
+rate_chunks_processed
+```
+and the following should be zero if there is no errors
+```
+num_blocks_processed_with_error
+num_chunks_processed_with_error
+num_short_chunks_processed_with_error
+num_subchunk_crc_errors
+num_subchunk_errors
+num_subchunk_trunc_errors
+num_subchunks_processed_with_error
+```
+Note that during the start of dataflow some errors can occur, but this is due to data being readout between the start and end of a chunk. After ~10s the window should update and show no errors.
+
+To stop the test run the following:
+```
+stop
+scrap
+```
+then exit the program with Ctrl-D then Ctrl-C.
+#### Test ADC recording with the optical links
+run the following command:
+```bash
+python -m flxlibs.app_confgen -n 10 -t 0 -m "0-4:0-4" -e app_flx_10.json
+```
+which prevents the internal emulator from running.
+Then run the following:
+```bash
+./test-communication.sh
+daq_application -c stdin://app_flx_10.json -n test_fe
+```
+once in the daq_application run the commands:
+```
+init conf start
+```
+and here you should see no dataflow on any link handlers. Now configure the front end device to send data along the optical fibers and you should see the link handler information update similar to the previous test.
+
+To stop the test run the following:
+```
+stop
+scrap
+```
+then exit the program with Ctrl-D then Ctrl-C.
+#### Test TP dataflow with the wibulator
+run the following command:
+```bash
+python -m flxlibs.app_confgen -n 0 -t 2 -m "5:5" -e app_flx_2.json
+```
+run the daq_app as before:
+```bash
+./test-communication.sh
+daq_application -c stdin://app_flx_10.json -n test_wib
+init conf start
+```
+and then enable the wibulator in another terminal:
+```bash
+./run_wibulator.sh
+```
+and you can spy on the link processors by adding either `watch-0` or `watch-1` as an argument.
+if successful you should see dataflow on the two link handlers.
+
+To stop the test run the following:
+```
+stop
+scrap
+```
+then exit the program with Ctrl-D then Ctrl-C.
+#### Test TP dataflow with the internal emulator
+run the following command:
+```bash
+python -m flxlibs.app_confgen -n 10 -t 2 -m "0-5:0-5" -e -E app_flx_12.json
+```
+run the daq_app as before:
+```bash
+./test-communication.sh
+daq_application -c stdin://app_flx_10.json -n test_emu
+init conf start
+```
+now enable the hitfinding TPG in GBT mode:
+```bash
+./set_gbt.sh
+```
+and you should see dataflow on link handlers 5 and 11. ***Note the TP links which have a smaller data rate than the adc links.***
+
+To stop the test run the following:
+```
+stop
+scrap
+```
+then exit the program with Ctrl-D then Ctrl-C.
+#### Test TP dataflow with the fe
+run the following command:
+```bash
+python -m flxlibs.app_confgen -n 10 -t 2 -m "0-5:0-5" -e app_flx_12.json
+```
+run the daq_app as before:
+```bash
+./test-communication.sh
+daq_application -c stdin://app_flx_10.json -n test_fe
+init conf start
+```
+Next configure the front end to send data. Once done the adc links should have non zero data rates. 
+
+Now enable the hitfinding TPG in GBT mode:
+```bash
+./set_gbt.sh
+```
+and you should see dataflow on link handlers 5 and 11.
+
+To stop the test run the following:
+```
+stop
+scrap
+```
+then exit the program with Ctrl-D then Ctrl-C.
