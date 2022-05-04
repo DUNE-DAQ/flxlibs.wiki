@@ -277,7 +277,7 @@ init conf start
 ```
 and then enable the wibulator in another terminal:
 ```bash
-./run_wibulator.sh
+./set_wibulator.sh
 ```
 and you can spy on the link processors by adding either `watch-0` or `watch-1` as an argument.
 if successful you should see dataflow on the two link handlers.
