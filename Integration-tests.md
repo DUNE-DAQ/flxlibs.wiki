@@ -311,7 +311,7 @@ stop
 scrap
 ```
 then exit the program with Ctrl-D then Ctrl-C.
-#### Test TP dataflow with the fe
+#### Test TP dataflow with the optical links
 run the following command:
 ```bash
 python -m flxlibs.app_confgen -n 10 -t 2 -m "0-5:0-5" -e app_flx_12.json
