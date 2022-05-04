@@ -246,6 +246,8 @@ which prevents the internal emulator from running.
 Then run the following:
 ```bash
 ./test-communication.sh
+femu -d 0 -n
+femu -d 1 -n
 daq_application -c stdin://app_flx_10.json -n test_fe
 ```
 once in the daq_application run the commands:
@@ -268,6 +270,8 @@ python -m flxlibs.app_confgen -n 0 -t 2 -m "5:5" -e app_flx_2.json
 run the daq_app as before:
 ```bash
 ./test-communication.sh
+femu -d 0 -n
+femu -d 1 -n
 daq_application -c stdin://app_flx_10.json -n test_wib
 init conf start
 ```
@@ -315,6 +319,8 @@ python -m flxlibs.app_confgen -n 10 -t 2 -m "0-5:0-5" -e app_flx_12.json
 run the daq_app as before:
 ```bash
 ./test-communication.sh
+femu -d 0 -n
+femu -d 0 -n
 daq_application -c stdin://app_flx_10.json -n test_fe
 init conf start
 ```
