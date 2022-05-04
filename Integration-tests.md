@@ -188,10 +188,10 @@ which will configure the hitfinding tpg to process data from the elinks. this wi
 ./set_gbt.sh watch-1 # watch processor on SLR 1
 ```
 ### test readout with DUNE-DAQ
-***to correctly generate the configurations a branch of flxlibs is required: `sbhuller/cardctrl-conf-fix`***
+***to correctly generate the configurations in dunedaq-v2.11.0, the develop branch of flxlibs is required:***
 ```bash
 cd sourcecode
-git clone https://github.com/DUNE-DAQ/flxlibs.git -b sbhuller/cardctrl-conf-fix
+git clone https://github.com/DUNE-DAQ/flxlibs.git
 dbt-workarea-env
 dbt-build.py
 cd ..
