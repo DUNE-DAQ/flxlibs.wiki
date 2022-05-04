@@ -320,7 +320,7 @@ run the daq_app as before:
 ```bash
 ./test-communication.sh
 femu -d 0 -n
-femu -d 0 -n
+femu -d 1 -n
 daq_application -c stdin://app_flx_12.json -n test_fe
 init conf start
 ```
