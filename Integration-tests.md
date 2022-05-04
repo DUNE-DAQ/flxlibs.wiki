@@ -272,7 +272,7 @@ run the daq_app as before:
 ./test-communication.sh
 femu -d 0 -n
 femu -d 1 -n
-daq_application -c stdin://app_flx_10.json -n test_wib
+daq_application -c stdin://app_flx_2.json -n test_wib
 init conf start
 ```
 and then enable the wibulator in another terminal:
@@ -296,7 +296,7 @@ python -m flxlibs.app_confgen -n 10 -t 2 -m "0-5:0-5" -e -E app_flx_12.json
 run the daq_app as before:
 ```bash
 ./test-communication.sh
-daq_application -c stdin://app_flx_10.json -n test_emu
+daq_application -c stdin://app_flx_12.json -n test_emu
 init conf start
 ```
 now enable the hitfinding TPG in GBT mode:
@@ -321,7 +321,7 @@ run the daq_app as before:
 ./test-communication.sh
 femu -d 0 -n
 femu -d 0 -n
-daq_application -c stdin://app_flx_10.json -n test_fe
+daq_application -c stdin://app_flx_12.json -n test_fe
 init conf start
 ```
 Next configure the front end to send data. Once done the adc links should have non zero data rates. 
