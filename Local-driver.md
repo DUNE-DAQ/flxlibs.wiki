@@ -5,7 +5,7 @@ In order to ensure absolute consistency with the software externals, the DUNE re
 With `sudo` rights or as `root` one needs to do the following steps:
 ```
 mkdir /opt/felix
-cp -r /cvmfs/dune.opensciencegrid.org/dunedaq/DUNE/products/felix/v1_2_2 /opt/felix/
+cp -r /cvmfs/dunedaq.opensciencegrid.org/products/felix/v1_2_2 /opt/felix/
 cd /opt/felix/v1_2_2/Linux64bit+4.18-2.28-e19-prof/drivers_rcc/src/
 make -j
 cd ../script
