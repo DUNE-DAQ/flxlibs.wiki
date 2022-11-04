@@ -74,17 +74,28 @@ creating node /dev/flx0
 creating node /dev/flx1
 ```
 
-then it has successfully worked, if you see errors, then reboot the machine and try again.
+then it has successfully worked; if you see errors, then reboot the machine and try again.
 
-*Note you can ignore error messeges about regmap verision mismatches*
+*Note you can ignore error messages about regmap version mismatches*
+
+To check if you have programmed the correct file, check the git tag of the firmware with the following command(from the dune-daq environment):
+```
+dtpbutler.py -v flx-0-p2-hf
+```
+This will result into:
+
+![Screenshot from 2022-11-02 18-29-55](https://user-images.githubusercontent.com/8162817/199957247-ea84783c-2de0-4e51-9f3c-66596d4fdec7.png)
+
+which is the tag information for FW v3.0.0
+
 
 ### DUNEDAQ software:
 
-First ensure you have setup a dunedaq enivronmet, following these instructions:
+First, ensure you have set up a dunedaq environment, following these instructions:
 [https://dune-daq-sw.readthedocs.io/en/latest/packages/daq-buildtools/#running-a-release-from-cvmfs](https://dune-daq-sw.readthedocs.io/en/latest/packages/daq-buildtools/#running-a-release-from-cvmfs)
 
 
-Clone dtp-pattens in your working directory, a repository containing fake data patterns to test with the FELIX:
+Clone dtp-patterns in your working directory, a repository containing fake data patterns to test with the FELIX:
 
 ```bash
 git clone ssh://git@gitlab.cern.ch:7999/dune-daq/readout/dtp-patterns.git
